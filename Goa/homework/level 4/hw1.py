@@ -31,5 +31,5 @@ Building = " Archi's B"
 Floor = " Sixth"
 print(City + District + Building + Floor)
 
-Age = str(input("Your Age: "))
+Age = (input("Your Age: "))
 print("You are " + Age + " years old")
