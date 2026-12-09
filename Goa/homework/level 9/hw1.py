@@ -50,7 +50,7 @@ else:
 
 
 Password = input("Enter a password: ")
-if Password == "GoaMagari123":
+if Password == "Goa123":
     print("Password is correct")
 else:
     print("Password is incorrect")
